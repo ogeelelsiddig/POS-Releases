@@ -1,0 +1,17 @@
+;aiu;
+
+[Update]
+Name = POS System
+ProductVersion = 1.0.1.0
+URL = https://github.com/ogeelelsiddig/POS-Releases/releases/download/v1.0.1/POS.System.exe
+Size = 103378864
+SHA256 = EBA2E738533920F63D444559D1C8E3A72F3FBD2CD37395AB8501C5C51A9FD1E2
+MD5 = bfe5f1c9a7a561183fc4f9ee66c4cbe7
+ServerFileName = POS System.exe
+RegistryKey = HKUD\Software\Ogeel Elsiddig\POS System\Version
+Version = 1.0.1.0
+Description = - New top bar with quick search and alerts
+Description1 = - Collapsible sidebar
+Description2 = - Richer dashboard
+Description3 = - Refreshed Till screen
+Description4 = - WhatsApp buy-key button on the activation screen
