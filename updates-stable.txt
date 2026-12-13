@@ -2,15 +2,22 @@
 
 [Update]
 Name = POS System
-ProductVersion = 1.0.1.0
-URL = https://github.com/ogeelelsiddig/POS-Releases/releases/download/v1.0.1/POS.System.exe
-Size = 104139660
-SHA256 = D5C01759C88F8CFDCD675DA38A28562BAEE8F79FD6FFF31B9941DBD53BB6E33F
+ProductVersion = 1.0.2.0
+URL = https://github.com/ogeelelsiddig/POS-Releases/releases/download/v1.0.2/POS.System.exe
+Size = 103447837
+SHA256 = E80625DB57AE7F5945D10D4AEDF6941F2C4DA6D7CABE0524EFBB362FD0151A20
+MD5 = 41a5db1efa9aac3a2987bb4cc1510b5b
 ServerFileName = POS System.exe
 RegistryKey = HKUD\Software\Ogeel Elsiddig\POS System\Version
-Version = 1.0.1.0
-Description = - New top bar with quick search and alerts
-Description1 = - Collapsible sidebar
-Description2 = - Richer dashboard
-Description3 = - Refreshed Till screen
-Description4 = - WhatsApp buy-key button on the activation screen
+Version = 1.0.2.0
+Description = Version 1.0.2 — Important fixes update
+Description1 = What's new:
+Description2 = - English-mode Till screen now fully works
+Description3 = - Sales-return invoice loading fixed, with clear messages always shown
+Description4 = - Error messages are now shown in full, never clipped
+Description5 = - Purchase dialog, dashboard, and sidebar improved
+Description6 = - Money fixes: shift cash counted from posted sales only
+Description7 = - Returns can no longer exceed sold quantities, credit limits enforced
+Description8 = - Full purchase returns added
+Description9 = - Usage telemetry is off by default and only runs with your consent
+Description10 = Install over your current version — your data stays intact.
