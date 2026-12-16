@@ -2,22 +2,17 @@
 
 [Update]
 Name = POS System
-ProductVersion = 1.0.2.0
-URL = https://github.com/ogeelelsiddig/POS-Releases/releases/download/v1.0.2/POS.System.exe
-Size = 103447837
-SHA256 = E80625DB57AE7F5945D10D4AEDF6941F2C4DA6D7CABE0524EFBB362FD0151A20
-MD5 = 41a5db1efa9aac3a2987bb4cc1510b5b
+ProductVersion = 1.0.3.0
+URL = https://github.com/ogeelelsiddig/POS-Releases/releases/download/v1.0.3/POS.System.exe
+Size = 103425182
+SHA256 = F953124AADAE95ED17BDB8F3416E071F65E90054478C9B4DE125C63B416B8862
+MD5 = 411c16e4b1d76c814b3b1be98709fa01
 ServerFileName = POS System.exe
 RegistryKey = HKUD\Software\Ogeel Elsiddig\POS System\Version
-Version = 1.0.2.0
-Description = Version 1.0.2 — Important fixes update
-Description1 = What's new:
-Description2 = - English-mode Till screen now fully works
-Description3 = - Sales-return invoice loading fixed, with clear messages always shown
-Description4 = - Error messages are now shown in full, never clipped
-Description5 = - Purchase dialog, dashboard, and sidebar improved
-Description6 = - Money fixes: shift cash counted from posted sales only
-Description7 = - Returns can no longer exceed sold quantities, credit limits enforced
-Description8 = - Full purchase returns added
-Description9 = - Usage telemetry is off by default and only runs with your consent
-Description10 = Install over your current version — your data stays intact.
+Version = 1.0.3.0
+Description = Version 1.0.3
+Description1 = - Local AI inside the system via Ollama
+Description2 = - Ask about your sales and products from the AI screen
+Description3 = - Works offline with no API key
+Description4 = - Choose your installed model in Settings
+Description5 = - Faster and more stable answers
